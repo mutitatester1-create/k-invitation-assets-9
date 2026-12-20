@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="kbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a3223f"/><stop offset="1" stop-color="#5c0f22"/></linearGradient>
+    <linearGradient id="kau" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5dc98"/><stop offset="1" stop-color="#c3923a"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#kbg)"/>
+  <g transform="translate(256 256) scale(0.72) translate(-262 -250)">
+    <rect x="150" y="128" width="54" height="258" rx="27" fill="#fff"/>
+    <path d="M210 268 L324 150" stroke="#fff" stroke-width="54" stroke-linecap="round"/>
+    <path d="M236 244 L342 374" stroke="url(#kau)" stroke-width="54" stroke-linecap="round"/>
+    <path d="M384 120 c-8 -12 -28 -9 -28 7 c0 13 28 29 28 29 s28 -16 28 -29 c0 -16 -20 -19 -28 -7z" fill="url(#kau)"/>
+  </g>
+</svg>
